@@ -11,7 +11,7 @@
 
 Kevin Qiu<sup>1</sup>, Kyle Liam Walker<sup>2,3</sup>, Mike Yan Michelis<sup>4</sup>, Marek Cygan<sup>1</sup>, Josie Hughes<sup>2</sup><br>
 <sup>1</sup>University of Warsaw, <sup>2</sup>EPFL, <sup>3</sup>University of Liverpool, <sup>4</sup>ETH Zurich<br>
-IEEE Robotics and Automation Letters, 2027
+IEEE Robotics and Automation Letters, 2027 (presented at ICRA 2027)
 
 **Swim2Real** calibrates the simulator of a soft robotic fish from swimming
 videos. A vision-language model (VLM) watches real and simulated swimming side
