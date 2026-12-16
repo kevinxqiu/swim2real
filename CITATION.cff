@@ -37,5 +37,10 @@ preferred-citation:
     - family-names: Hughes
       given-names: Josie
   journal: "IEEE Robotics and Automation Letters"
-  year: 2026
+  volume: 12
+  issue: "1"
+  start: 366
+  end: 373
+  month: 1
+  year: 2027
   doi: "10.1109/LRA.2026.3752343"

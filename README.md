@@ -2,7 +2,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.20827-b31b1b.svg)](https://arxiv.org/abs/2603.20827)
 [![Project Page](https://img.shields.io/badge/Project-Page-0f9d58.svg)](https://swim2real.github.io)
-[![RA-L 2026](https://img.shields.io/badge/RA--L-2026-orange.svg)](https://doi.org/10.1109/LRA.2026.3752343)
+[![RA-L 2027](https://img.shields.io/badge/RA--L-2027-orange.svg)](https://doi.org/10.1109/LRA.2026.3752343)
 [![Run records](https://img.shields.io/badge/Run%20records-v1.0.0-6f42c1.svg)](https://github.com/kevinxqiu/swim2real/releases/tag/v1.0.0)
 [![CI](https://github.com/kevinxqiu/swim2real/actions/workflows/ci.yml/badge.svg)](https://github.com/kevinxqiu/swim2real/actions/workflows/ci.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
@@ -11,7 +11,7 @@
 
 Kevin Qiu<sup>1</sup>, Kyle Liam Walker<sup>2,3</sup>, Mike Yan Michelis<sup>4</sup>, Marek Cygan<sup>1</sup>, Josie Hughes<sup>2</sup><br>
 <sup>1</sup>University of Warsaw, <sup>2</sup>EPFL, <sup>3</sup>University of Liverpool, <sup>4</sup>ETH Zurich<br>
-IEEE Robotics and Automation Letters, 2026
+IEEE Robotics and Automation Letters, 2027
 
 **Swim2Real** calibrates the simulator of a soft robotic fish from swimming
 videos. A vision-language model (VLM) watches real and simulated swimming side
@@ -198,7 +198,10 @@ tests/                       CPU tests, including golden tests against the paper
   title   = {Swim2Real: Vision-Language Models for Simulator Calibration of a Soft Robotic Fish},
   author  = {Qiu, Kevin and Walker, Kyle Liam and Michelis, Mike Yan and Cygan, Marek and Hughes, Josie},
   journal = {IEEE Robotics and Automation Letters},
-  year    = {2026},
+  volume  = {12},
+  number  = {1},
+  pages   = {366--373},
+  year    = {2027},
   doi     = {10.1109/LRA.2026.3752343}
 }
 ```

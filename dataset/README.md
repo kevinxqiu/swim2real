@@ -3,7 +3,7 @@
 Compact numerical records accompanying *Swim2Real: Vision-Language Models
 for Simulator Calibration of a Soft Robotic Fish*, Kevin Qiu, Kyle Liam
 Walker, Mike Yan Michelis, Marek Cygan and Josie Hughes, IEEE Robotics and
-Automation Letters, 2026. The [paper](https://arxiv.org/abs/2603.20827) and
+Automation Letters, 2027. The [paper](https://arxiv.org/abs/2603.20827) and
 [code](https://github.com/kevinxqiu/swim2real) describe the calibration method.
 
 The records recompute the calibration outcomes on a laptop CPU with NumPy.
